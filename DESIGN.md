@@ -21,8 +21,20 @@ A mirror-work store: the shop floor is a dark petrol room where every product si
 - Quantity controls are brass glyphs inside a hairline capsule; the add button fills brass on hover.
 - Focus is a brass ring at 3px offset; the caret and selection are brass.
 
-## Layout
+## Composition
 
-- Desktop: two-column hero, six-ring category row, four-up selected shelf, three-up catalog.
-- Tablet: hero stacks, catalog and shelf fall to two columns.
-- Phone: two-up catalog with smaller arches, brand and search restack, the panel takes the viewport width minus 6%.
+The page is built as a shrine, not a shop front:
+
+- **Masthead** — the wordmark sits dead centre, the search on its left, the actions on its right; the nav runs centred beneath it. Nothing is left-aligned.
+- **Shrine hero** — a single tall arch holds the photograph, and the title, sentence and action sit centred beneath it under the star-masked ceiling. It refuses the two-column hero every category template ships.
+- **Gallery wall** — the catalog is two columns of tall arched plates, each even card dropped 64px so the wall reads as hung, not stacked. Card copy is centred.
+- **Selected shelf** — a centred band with its heading above the four plates, not a rail beside them.
+
+## Responsive
+
+- Below 1040px the masthead folds to two rows, the wall loses its stagger, and the shelf falls to two.
+- On phones the wall becomes one column of large arches, the brand and search restack, and the panel takes the viewport width minus 6%.
+
+## Motion
+
+No element moves under the pointer: hover warms the border, lifts the shadow, and scales the photograph 2.5% inside its frame, so no control ever chases the cursor.
