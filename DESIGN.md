@@ -43,3 +43,12 @@ Below 760px a brass-ruled purchase bar pins to the bottom of the viewport with t
 ## Motion
 
 No element moves under the pointer: hover warms the border, lifts the shadow, and scales the photograph 2.5% inside its frame, so no control ever chases the cursor.
+## Surfaces
+
+Every overlay is a centred shrine, 520px wide, and the composition inside is stacked rather than columnar:
+
+- **Product detail** — the gallery is a horizontal snap strip of arched frames (all five dye photographs keep their arch), the sentence and specifications sit centred, and the add control spans the width beneath.
+- **Cart** — one column: headed list, then the bordered summary directly below it, every action (checkout, continue, clear) a full-width button inside the summary.
+- **Checkout** — a single centred column with centred labels and centred input text.
+- **Favourites** — an arched 56px thumbnail beside the title.
+
