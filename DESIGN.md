@@ -13,7 +13,8 @@ A mirror-work store: the shop floor is a dark petrol room where every product si
 - Eight-point star tile drawn as authored SVG geometry, used once behind the hero and masked out before it becomes wallpaper.
 - Arched product photography (`border-radius: 104px 104px 8px 8px`), mirrored in the hero and detail panel — the niche is the recurring shape.
 - Symmetry: centred category ring, paired hero columns, centred footer.
-- Type is Vazirmatn at 15px/1.85 for body, display at `clamp(28px,4.2vw,54px)`; no letter-spacing on Persian text, tabular numerals for counts and quantities.
+- Type is **Samim** (SIL OFL, self-hosted) at 15.5px/1.92 for body and at `clamp(28px,4.2vw,54px)` for display: a bookish Persian face with generous counters that holds up against brass hairlines. No letter-spacing on Persian text; tabular numerals for counts and quantities.
+- The product detail is a niche showcase, not a two-column spec panel: the photograph takes the full width in an arch, the sentence sits centred beneath it, specifications become outlined capsules, and the quantity control closes the composition at full width.
 
 ## Interaction
 
@@ -34,6 +35,10 @@ The page is built as a shrine, not a shop front:
 
 - Below 1040px the masthead folds to two rows, the wall loses its stagger, and the shelf falls to two.
 - On phones the wall becomes one column of large arches, the brand and search restack, and the panel takes the viewport width minus 6%.
+
+## Mobile chrome
+
+Below 760px a brass-ruled purchase bar pins to the bottom of the viewport with the live item count and a single "مشاهدهٔ سبد" action. It retires while the cart dialog is open so the dialog is never crowded.
 
 ## Motion
 
