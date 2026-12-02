@@ -17,7 +17,12 @@ const products=[
 {id:'argan-oil',cat:'oil',name:'روغن آرگان',image:'argan-oil.webp',desc:'روغن آرگان برای مراقبت و نرم‌کردن مو.',specs:['نرم‌کننده پس از حمام','ادعای محافظت در برابر حرارت و نور','قابل استفاده برای پوست سر و مراقبت از ریزش مو']},
 {id:'bleaching-powder',cat:'color',name:'پودر دکلره',image:'bleaching-powder.webp',desc:'پودر دکلره؛ پیش از استفاده، دستور و هشدارهای روی بسته‌بندی را بررسی کنید.',specs:['بدون آمونیاک','در دو رنگ آبی و سفید','قابلیت رسیدن به پایه ۹ و ۱۰']},
 {id:'instant-dye',cat:'color',name:'رنگ موی Strong Instant',image:'instant-dye-1.webp',images:['instant-dye-1.webp','instant-dye-2.webp','instant-dye-3.webp','instant-dye-4.webp','instant-dye-5.webp'],desc:'رنگ موی Strong Instant در چند نمونه رنگی.',specs:['بدون آمونیاک','ماندگاری: تا ۲ ماه','قابل استفاده به‌تنهایی یا ترکیب با ماسک و اکسیدان؛ دستور روی بسته‌بندی را ملاک قرار دهید']},
-{id:'junior-supreme',cat:'keratin',name:'جونیور سوپریم',image:'junior-supreme.webp',desc:'محصول جونیور سوپریم.',specs:['صافی و درخشندگی','ضد زردی و ضد وز']}
+{id:'junior-supreme',cat:'keratin',name:'جونیور سوپریم',image:'junior-supreme.webp',desc:'محصول جونیور سوپریم.',specs:['صافی و درخشندگی','ضد زردی و ضد وز']},
+{id:'sesame-hair-oil',cat:'oil',name:'روغن کنجد تصفیه‌شده',image:'sesame-oil.webp',desc:'روغن کنجد برای مراقبت و درخشندگی مو.',specs:['تصفیه‌شدهٔ سرد','مناسب موهای خشک','بدون عطر افزوده']},
+{id:'aleppo-hair-soap',cat:'shampoo',name:'صابون زیتون حلب',image:'aleppo-soap.webp',desc:'صابون زیتون سنتی برای شست‌وشوی مو.',specs:['روغن زیتون و سود','برش دستی','بدون رنگ افزوده']},
+{id:'tragacanth-mask',cat:'mask',name:'ماسک کتیرا و گلاب',image:'gum-tragacanth.webp',desc:'ماسک گیاهی برای حالت‌دهی و نرمی مو.',specs:['کتیرای خالص','گلاب دو آتشه','مناسب موهای وز']},
+{id:'olive-herbal-soap',cat:'shampoo',name:'صابون گیاهی زیتون',image:'olive-soap.webp',desc:'صابون گیاهی ساده برای مو و بدن.',specs:['روغن زیتون','بدون عطر','مناسب پوست حساس']},
+{id:'damask-rose-tonic',cat:'mask',name:'تونیک گلاب محمدی',image:'rose-water.webp',desc:'گلاب برای تازگی پوست سر و مو.',specs:['تقطیر سنتی','بدون الکل','مناسب استفادهٔ روزانه']}
 ];
 const byId=id=>products.find(p=>p.id===id), image=(p,alt='',attr='')=>`<img src="assets/products/${p.image}" alt="${alt||p.name}" ${attr}>`;
 

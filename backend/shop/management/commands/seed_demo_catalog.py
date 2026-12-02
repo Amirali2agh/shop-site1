@@ -29,6 +29,11 @@ DEMO_PRODUCTS = [
     ("bleaching-powder", "پودر دکلره", "color", "bleaching-powder.webp", "پودر دکلره."),
     ("instant-dye", "رنگ موی Strong Instant", "color", "instant-dye-1.webp", "رنگ موی Strong Instant."),
     ("junior-supreme", "جونیور سوپریم", "keratin", "junior-supreme.webp", "محصول جونیور سوپریم."),
+    ("sesame-hair-oil", "روغن کنجد تصفیه‌شده", "oil", "sesame-oil.webp", "روغن کنجد برای مراقبت و درخشندگی مو."),
+    ("aleppo-hair-soap", "صابون زیتون حلب", "shampoo", "aleppo-soap.webp", "صابون زیتون سنتی برای شست‌وشوی مو."),
+    ("tragacanth-mask", "ماسک کتیرا و گلاب", "mask", "gum-tragacanth.webp", "ماسک گیاهی برای حالت‌دهی و نرمی مو."),
+    ("olive-herbal-soap", "صابون گیاهی زیتون", "shampoo", "olive-soap.webp", "صابون گیاهی ساده برای مو و بدن."),
+    ("damask-rose-tonic", "تونیک گلاب محمدی", "mask", "rose-water.webp", "گلاب برای تازگی پوست سر و مو."),
 ]
 
 DEMO_STOCK = 25
