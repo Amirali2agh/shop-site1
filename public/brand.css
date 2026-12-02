@@ -1,1 +1,8 @@
-.brand,.footer img{background:var(--navy);border-radius:7px;padding:6px 9px}.announcement,.nav{font-size:13px}@media(max-width:580px){.announcement,.nav{font-size:12px}.nav{gap:10px}}
+/* آینه — brand marks sit on the brass-ruled dark ground. */
+.brand img{width:118px;height:auto}
+.footer img{width:104px;opacity:.8}
+.announcement,.nav{font-size:13px}
+@media(max-width:760px){
+  .announcement,.nav{font-size:12px}
+  .brand img{width:96px}
+}
